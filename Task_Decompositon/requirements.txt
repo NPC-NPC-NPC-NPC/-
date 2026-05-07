@@ -1,0 +1,12 @@
+# 核心大模型API调用（兼容OpenAI格式）
+openai>=1.0.0
+# 读取Word文档
+python-docx>=0.8.11
+# 联网请求
+requests>=2.31.0
+# 环境变量管理
+python-dotenv>=1.0.0
+# GUI 界面
+PyQt5>=5.15.0
+# PDF 文件读取
+PyMuPDF>=1.20.0
